@@ -1,0 +1,16 @@
+# 日志与调试产物
+*.log
+MHR_KeyAltSetting_debug.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+
+# 本地保留资料（不随仓库发布）
+开发文档.md
+_工具与脚本/
+MHR_KeyAltSetting_Original.lua
